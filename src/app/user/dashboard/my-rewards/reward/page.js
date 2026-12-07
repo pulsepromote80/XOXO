@@ -122,7 +122,19 @@ const Reward = () => {
               PerformanceRewardListData.performanceReward.map((rank, index) => (
                 <tr key={index} className="table-row">
                   <td className="td-cell">{index + 1}</td>
-                  <td className="td-cell rank-name">{rank.RewardTitle}</td>
+                  <td className="td-cell rank-name">
+                    <div className="rank-title-container">
+                      {rank.RankIcon && (
+                        <img 
+                          src={rank.RankIcon} 
+                          alt={rank.RewardTitle} 
+                          className="rank-icon-img"
+                          style={{ width: '30px', height: '30px' }}
+                        />
+                      )}
+                      <span>{rank.RewardTitle}</span>
+                    </div>
+                  </td>
                   <td className="td-cell">${rank.RequiredBusiness}</td>
                   <td className="td-cell">{rank.Amount}</td>
                
