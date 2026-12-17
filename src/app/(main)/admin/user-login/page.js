@@ -59,8 +59,6 @@ export default function UserLoginPage() {
       const encryptedUsername = encryptData(usernameToEncrypt);
       const encryptedPassword = encryptData(authData.AuthPass);
 
-      console.log("🔐 Original Username:", usernameToEncrypt);
-      console.log("🔐 Encrypted Username:", encryptedUsername);
 
       const baseUrl = `${window.location.origin}/user/login`;
 
