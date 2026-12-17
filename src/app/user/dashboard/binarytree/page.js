@@ -566,7 +566,7 @@ export default function BinaryTree() {
       }
 
       const response = await fetch(
-        `https://app.xoxofx.com/api/Community/getdownLineTreeDetails?Loginid=${userId}`,
+        `https://apps.robofx.ai/api/Community/getdownLineTreeDetails?Loginid=${userId}`,
         {
           headers: {
             Authorization: `Bearer ${token}`,
